@@ -1,0 +1,93 @@
+/* WP Calendar Events - Admin Styles */
+
+.wpce-admin-container {
+    max-width: 1200px;
+}
+
+.wpce-form-section,
+.wpce-list-section,
+.wpce-shortcode-section {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.wpce-form-section h2,
+.wpce-list-section h2,
+.wpce-shortcode-section h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.wpce-notice {
+    margin: 10px 0 !important;
+}
+
+/* Events table */
+#wpce-events-list {
+    margin-top: 15px;
+}
+
+#wpce-events-list table {
+    border-collapse: collapse;
+}
+
+#wpce-events-list th,
+#wpce-events-list td {
+    padding: 10px;
+    vertical-align: top;
+}
+
+#wpce-events-list td:last-child {
+    white-space: nowrap;
+}
+
+.wpce-edit-btn,
+.wpce-delete-btn {
+    margin-right: 5px !important;
+}
+
+.wpce-delete-btn {
+    color: #a00 !important;
+}
+
+.wpce-delete-btn:hover {
+    color: #dc3232 !important;
+}
+
+/* Shortcode documentation */
+.wpce-shortcode-section code {
+    background: #f0f0f1;
+    padding: 3px 6px;
+    border-radius: 3px;
+}
+
+.wpce-shortcode-section h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.wpce-shortcode-section table {
+    margin-top: 10px;
+}
+
+.wpce-shortcode-section table code {
+    white-space: nowrap;
+}
+
+/* Date picker enhancements */
+.ui-datepicker {
+    z-index: 999999 !important;
+}
+
+/* Form improvements */
+.form-table textarea {
+    min-height: 80px;
+}
+
+.wpce-datepicker {
+    cursor: pointer;
+}

@@ -1,0 +1,282 @@
+/* WP Calendar Events - Frontend Styles */
+
+/* Base styles */
+.wpce-events {
+    font-family: inherit;
+    line-height: 1.6;
+}
+
+.wpce-no-events {
+    padding: 20px;
+    text-align: center;
+    color: #666;
+    background: #f9f9f9;
+    border-radius: 4px;
+}
+
+/* ============================================
+   LIST FORMAT
+   ============================================ */
+.wpce-list-format .wpce-events-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.wpce-list-format .wpce-event-item {
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    background: #f9f9f9;
+    border-left: 4px solid #0073aa;
+    border-radius: 0 4px 4px 0;
+}
+
+.wpce-list-format .wpce-event-date {
+    font-weight: 600;
+    color: #0073aa;
+    margin-right: 10px;
+}
+
+.wpce-list-format .wpce-event-date-enhanced {
+    font-style: italic;
+    color: #666;
+    margin-right: 10px;
+}
+
+.wpce-list-format .wpce-event-description {
+    color: #333;
+}
+
+/* ============================================
+   TABLE FORMAT
+   ============================================ */
+.wpce-table-format .wpce-events-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+.wpce-table-format .wpce-events-table th,
+.wpce-table-format .wpce-events-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.wpce-table-format .wpce-events-table th {
+    background: #0073aa;
+    color: #fff;
+    font-weight: 600;
+}
+
+.wpce-table-format .wpce-events-table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.wpce-table-format .wpce-events-table tr:hover {
+    background: #f0f0f0;
+}
+
+.wpce-table-format .wpce-event-date {
+    white-space: nowrap;
+    font-weight: 500;
+}
+
+/* ============================================
+   CARDS FORMAT
+   ============================================ */
+.wpce-cards-format {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.wpce-event-card {
+    display: flex;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.wpce-event-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.wpce-card-date-badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 70px;
+    padding: 15px;
+    background: linear-gradient(135deg, #0073aa 0%, #005a87 100%);
+    color: #fff;
+}
+
+.wpce-card-day {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.wpce-card-month {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.wpce-card-content {
+    flex: 1;
+    padding: 15px;
+}
+
+.wpce-card-date-enhanced {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 8px;
+    font-style: italic;
+}
+
+.wpce-card-description {
+    color: #333;
+    font-size: 14px;
+}
+
+/* ============================================
+   COMPACT FORMAT
+   ============================================ */
+.wpce-compact-format {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.wpce-compact-item {
+    padding: 8px 0;
+    border-bottom: 1px dotted #ddd;
+}
+
+.wpce-compact-item:last-child {
+    border-bottom: none;
+}
+
+.wpce-compact-item strong {
+    color: #0073aa;
+}
+
+.wpce-compact-item em {
+    color: #888;
+    font-size: 0.9em;
+}
+
+/* ============================================
+   TIMELINE FORMAT
+   ============================================ */
+.wpce-timeline-format {
+    position: relative;
+    padding-left: 30px;
+}
+
+.wpce-timeline-format::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #ddd;
+}
+
+.wpce-timeline-item {
+    position: relative;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.wpce-timeline-marker {
+    position: absolute;
+    left: -24px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    background: #0073aa;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px #0073aa;
+}
+
+.wpce-timeline-item.wpce-past {
+    opacity: 0.7;
+}
+
+.wpce-timeline-item.wpce-past .wpce-timeline-marker {
+    background: #999;
+    box-shadow: 0 0 0 2px #999;
+}
+
+.wpce-timeline-item.wpce-today {
+    border-left: 4px solid #0073aa;
+}
+
+.wpce-timeline-item.wpce-today .wpce-timeline-marker {
+    background: #ff6b6b;
+    box-shadow: 0 0 0 2px #ff6b6b;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.wpce-timeline-date {
+    font-weight: 600;
+    color: #0073aa;
+    margin-bottom: 5px;
+}
+
+.wpce-timeline-enhanced {
+    font-size: 0.85em;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+.wpce-timeline-description {
+    color: #333;
+}
+
+/* ============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================ */
+@media (max-width: 600px) {
+    .wpce-cards-format {
+        grid-template-columns: 1fr;
+    }
+
+    .wpce-table-format .wpce-events-table {
+        font-size: 14px;
+    }
+
+    .wpce-table-format .wpce-events-table th,
+    .wpce-table-format .wpce-events-table td {
+        padding: 8px 10px;
+    }
+
+    .wpce-timeline-format {
+        padding-left: 25px;
+    }
+
+    .wpce-timeline-marker {
+        left: -19px;
+        width: 10px;
+        height: 10px;
+    }
+}
